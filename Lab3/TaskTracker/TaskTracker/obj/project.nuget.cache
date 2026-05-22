@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "DrnT62yZIxM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\user\\source\\repos\\TaskTracker\\TaskTracker\\TaskTracker.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\user\\.nuget\\packages\\communitytoolkit.mvvm\\8.3.2\\communitytoolkit.mvvm.8.3.2.nupkg.sha512"
+  ],
+  "logs": []
+}

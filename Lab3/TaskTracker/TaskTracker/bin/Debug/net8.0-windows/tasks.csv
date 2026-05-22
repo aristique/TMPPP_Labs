@@ -1,0 +1,7 @@
+Title,Priority,Status,CreatedAt
+"Изучить паттерн Observer",High,Pending,2026-05-07
+"Реализовать Command + Undo/Redo",High,Pending,2026-05-07
+"Написать стратегии сортировки",Medium,Pending,2026-05-07
+"Сделать кастомный Iterator",Medium,Pending,2026-05-07
+"Реализовать Template Method",Low,Pending,2026-05-07
+"Hello",Medium,Pending,2026-05-07

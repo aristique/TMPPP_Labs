@@ -1,0 +1,280 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"] AirBBC</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+        :root {
+            --bg: #f5f7fb;
+            --bg-body: #f0f2f8;
+            --nav-bg: #003579;
+            --nav-accent: #febb02;
+            --nav-text: #ffffff;
+            --card-bg: #ffffff;
+            --border-soft: #d0d7e2;
+            --text-main: #1f2933;
+            --text-muted: #6b7280;
+            --primary: #006ce4;
+            --primary-hover: #0053b3;
+            --radius-card: 16px;
+            --radius-input: 10px;
+            --shadow-card: 0 18px 35px rgba(15, 23, 42, 0.15);
+        }
+
+        * {
+            box-sizing: border-box;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg-body);
+            color: var(--text-main);
+        }
+
+        .app-shell {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            background: var(--nav-bg);
+            color: var(--nav-text);
+            padding: 14px 40px 12px;
+            box-shadow: 0 6px 16px rgba(15, 23, 42, 0.3);
+        }
+
+        .nav-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 700;
+            font-size: 22px;
+        }
+
+        .logo-mark {
+            width: 32px;
+            height: 32px;
+            border-radius: 8px;
+            background: var(--nav-accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #3b1f00;
+            font-size: 18px;
+        }
+
+        .nav-links a {
+            margin-left: 16px;
+            font-size: 14px;
+            color: var(--nav-text);
+            text-decoration: none;
+            padding: 6px 10px;
+            border-radius: 999px;
+            border: 1px solid transparent;
+        }
+
+            .nav-links a:hover {
+                border-color: rgba(255, 255, 255, 0.4);
+                background: rgba(0, 0, 0, 0.08);
+            }
+
+        .nav-bottom {
+            margin-top: 14px;
+        }
+
+        .nav-title {
+            font-size: 24px;
+            font-weight: 700;
+        }
+
+        .nav-subtitle {
+            margin-top: 4px;
+            font-size: 14px;
+            color: #dbeafe;
+        }
+
+        main {
+            flex: 1;
+            padding: 26px 16px 40px;
+        }
+
+        .page-container {
+            max-width: 1080px;
+            margin: 0 auto;
+        }
+
+        .search-card {
+            background: var(--card-bg);
+            border-radius: var(--radius-card);
+            margin-top: -40px;
+            padding: 18px 18px 18px;
+            box-shadow: var(--shadow-card);
+            border: 1px solid rgba(15, 23, 42, 0.06);
+        }
+
+        .search-row {
+            display: grid;
+            grid-template-columns: 2.2fr 1.4fr 1.4fr 1fr 0.9fr;
+            gap: 10px;
+            align-items: end;
+        }
+
+        .field-label {
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--text-muted);
+            margin-bottom: 4px;
+        }
+
+        .input, select, input[type="date"] {
+            width: 100%;
+            border-radius: var(--radius-input);
+            border: 1px solid var(--border-soft);
+            padding: 9px 11px;
+            font-size: 14px;
+            outline: none;
+            background: #f9fafb;
+            transition: 0.15s;
+        }
+
+            .input:focus,
+            select:focus,
+            input[type="date"]:focus {
+                border-color: var(--primary);
+                background: #ffffff;
+                box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+            }
+
+        .checkbox-row {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            margin-top: 4px;
+        }
+
+            .checkbox-row label {
+                font-size: 13px;
+                color: var(--text-main);
+            }
+
+        .primary-btn {
+            border: none;
+            border-radius: 10px;
+            padding: 11px 18px;
+            font-size: 15px;
+            font-weight: 600;
+            color: #ffffff;
+            background: var(--primary);
+            cursor: pointer;
+            transition: 0.15s;
+            box-shadow: 0 10px 18px rgba(37, 99, 235, 0.35);
+        }
+
+            .primary-btn:hover {
+                background: var(--primary-hover);
+                transform: translateY(-1px);
+                box-shadow: 0 14px 24px rgba(37, 99, 235, 0.45);
+            }
+
+        .secondary-link {
+            font-size: 13px;
+            color: var(--primary);
+            text-decoration: none;
+            margin-left: 10px;
+        }
+
+            .secondary-link:hover {
+                text-decoration: underline;
+            }
+
+        .summary-section {
+            margin-top: 20px;
+            display: grid;
+            grid-template-columns: 2.2fr 1fr;
+            gap: 16px;
+        }
+
+        .summary-card {
+            background: var(--card-bg);
+            border-radius: var(--radius-card);
+            padding: 16px 18px 18px;
+            border: 1px solid rgba(15, 23, 42, 0.06);
+        }
+
+        .summary-title {
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .summary-text {
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+
+        .summary-highlight {
+            margin-top: 8px;
+            font-size: 13px;
+            color: var(--text-main);
+        }
+
+        @@media (max-width: 900px) {
+            main {
+                padding: 18px 10px 30px;
+            }
+
+            header {
+                padding: 12px 16px 10px;
+            }
+
+            .search-card {
+                margin-top: -20px;
+                padding: 14px 14px 16px;
+            }
+
+            .search-row {
+                grid-template-columns: 1fr;
+            }
+
+            .summary-section {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="app-shell">
+        <header>
+            <div class="nav-top">
+                <div class="logo">
+                    <div class="logo-mark">🏨</div>
+                    AirBBC
+                </div>
+                <div class="nav-links">
+                    <a asp-controller="Booking" asp-action="Create">Book</a>
+                    <a asp-controller="Booking" asp-action="List">My bookings</a>
+                </div>
+            </div>
+            <div class="nav-bottom">
+                <div class="nav-title">Find your next stay</div>
+                <div class="nav-subtitle">Choose hotel, dates and extras in a couple of clicks</div>
+            </div>
+        </header>
+
+        <main>
+            <div class="page-container">
+                @RenderBody()
+            </div>
+        </main>
+    </div>
+</body>
+</html>

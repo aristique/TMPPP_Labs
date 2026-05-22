@@ -1,0 +1,78 @@
+﻿@using Microsoft.AspNetCore.Mvc.Rendering
+@model Lab1.Models.CreateBookingViewModel
+
+<div class="search-card">
+    <form asp-action="Create" method="post">
+        <div class="search-row">
+            <div>
+                <div class="field-label">Guest name</div>
+                <input asp-for="GuestName" class="input" placeholder="Who's checking in?" />
+            </div>
+
+            <div>
+                <div class="field-label">Hotel type</div>
+                <select asp-for="SelectedHotelType"
+                        asp-items="@(new SelectList(Model.HotelTypes))">
+                </select>
+            </div>
+
+            <div>
+                <div class="field-label">Room type</div>
+                <select asp-for="SelectedRoomType"
+                        asp-items="@(new SelectList(Model.RoomTypes))">
+                </select>
+            </div>
+
+            <div>
+                <div class="field-label">Check in</div>
+                <input asp-for="CheckIn" type="date" class="input" />
+            </div>
+
+            <div>
+                <div class="field-label">Check out</div>
+                <input asp-for="CheckOut" type="date" class="input" />
+            </div>
+        </div>
+
+        <div class="checkbox-row" style="margin-top:12px;">
+            <label>
+                <input asp-for="BreakfastIncluded" />
+                Breakfast
+            </label>
+            <label>
+                <input asp-for="TransferIncluded" />
+                Transfer
+            </label>
+
+            <span style="flex:1;"></span>
+
+            <button type="submit" class="primary-btn">Search & book</button>
+            <a asp-controller="Booking" asp-action="List" class="secondary-link">
+                My bookings
+            </a>
+        </div>
+    </form>
+</div>
+
+<div class="summary-section">
+    <div class="summary-card">
+        <div class="summary-title">Why book with AirBBC</div>
+        <div class="summary-text">
+            Flexible tariffs, instant confirmation and clear options for each booking.
+        </div>
+        <div class="summary-highlight">
+            • Choose hotel mood (business or resort) and room comfort level.<br />
+            • Add breakfast and transfer to build your own package.<br />
+            • Prototype bookings for groups in one click on the list page.
+        </div>
+    </div>
+    <div class="summary-card">
+        <div class="summary-title">Typical prices</div>
+        <div class="summary-text">
+            Single from €50, suites & apartments from €120–200 per night, depending on hotel type.
+        </div>
+        <div class="summary-highlight">
+            Breakfast and transfer are optional extras so you can keep it light or go full comfort.
+        </div>
+    </div>
+</div>

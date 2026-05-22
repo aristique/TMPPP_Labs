@@ -1,0 +1,409 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|f:\\6 semester\\tmppp\\lab1\\lab1\\lab1\\domain\\bookings\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|solutionrelative:lab1\\domain\\bookings\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|f:\\6 semester\\tmppp\\lab1\\lab1\\lab1\\domain\\bookings\\bookingbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|solutionrelative:lab1\\domain\\bookings\\bookingbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|f:\\6 semester\\tmppp\\lab1\\lab1\\lab1\\domain\\bookings\\bookingdirector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|solutionrelative:lab1\\domain\\bookings\\bookingdirector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|f:\\6 semester\\tmppp\\lab1\\lab1\\lab1\\domain\\bookings\\ibookingbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|solutionrelative:lab1\\domain\\bookings\\ibookingbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|f:\\6 semester\\tmppp\\lab1\\lab1\\lab1\\domain\\bookingmanager\\bookingmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|solutionrelative:lab1\\domain\\bookingmanager\\bookingmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|f:\\6 semester\\tmppp\\lab1\\lab1\\lab1\\models\\createbookingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|solutionrelative:lab1\\models\\createbookingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|f:\\6 semester\\tmppp\\lab1\\lab1\\lab1\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|solutionrelative:lab1\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|f:\\6 semester\\tmppp\\lab1\\lab1\\lab1\\domain\\rooms\\suiteroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|solutionrelative:lab1\\domain\\rooms\\suiteroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|f:\\6 semester\\tmppp\\lab1\\lab1\\lab1\\domain\\rooms\\iroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|solutionrelative:lab1\\domain\\rooms\\iroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|f:\\6 semester\\tmppp\\lab1\\lab1\\lab1\\domain\\rooms\\singleroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|solutionrelative:lab1\\domain\\rooms\\singleroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|f:\\6 semester\\tmppp\\lab1\\lab1\\lab1\\domain\\rooms\\apartmentroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|solutionrelative:lab1\\domain\\rooms\\apartmentroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|f:\\6 semester\\tmppp\\lab1\\lab1\\lab1\\domain\\hotelfactory\\resorthotelfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|solutionrelative:lab1\\domain\\hotelfactory\\resorthotelfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|f:\\6 semester\\tmppp\\lab1\\lab1\\lab1\\domain\\hotelfactory\\ihotelcomplexfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|solutionrelative:lab1\\domain\\hotelfactory\\ihotelcomplexfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|f:\\6 semester\\tmppp\\lab1\\lab1\\lab1\\domain\\hotelfactory\\businesshotelfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|solutionrelative:lab1\\domain\\hotelfactory\\businesshotelfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|f:\\6 semester\\tmppp\\lab1\\lab1\\lab1\\domain\\factory\\roomfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|solutionrelative:lab1\\domain\\factory\\roomfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|f:\\6 semester\\tmppp\\lab1\\lab1\\lab1\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|solutionrelative:lab1\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|f:\\6 semester\\tmppp\\lab1\\lab1\\lab1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|solutionrelative:lab1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|f:\\6 semester\\tmppp\\lab1\\lab1\\lab1\\domain\\prototype\\groupbookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|solutionrelative:lab1\\domain\\prototype\\groupbookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|f:\\6 semester\\tmppp\\lab1\\lab1\\lab1\\views\\booking\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|solutionrelative:lab1\\views\\booking\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|f:\\6 semester\\tmppp\\lab1\\lab1\\lab1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|solutionrelative:lab1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|f:\\6 semester\\tmppp\\lab1\\lab1\\lab1\\views\\booking\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|solutionrelative:lab1\\views\\booking\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|f:\\6 semester\\tmppp\\lab1\\lab1\\lab1\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|solutionrelative:lab1\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|f:\\6 semester\\tmppp\\lab1\\lab1\\lab1\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|solutionrelative:lab1\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|f:\\6 semester\\tmppp\\lab1\\lab1\\lab1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA19D2D-3F4A-4A1E-B771-0CCB7DBBB1C9}|Lab1\\Lab1.csproj|solutionrelative:lab1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IRoom.cs",
+              "DocumentMoniker": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Domain\\Rooms\\IRoom.cs",
+              "RelativeDocumentMoniker": "Lab1\\Domain\\Rooms\\IRoom.cs",
+              "ToolTip": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Domain\\Rooms\\IRoom.cs",
+              "RelativeToolTip": "Lab1\\Domain\\Rooms\\IRoom.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T09:53:10.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SingleRoom.cs",
+              "DocumentMoniker": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Domain\\Rooms\\SingleRoom.cs",
+              "RelativeDocumentMoniker": "Lab1\\Domain\\Rooms\\SingleRoom.cs",
+              "ToolTip": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Domain\\Rooms\\SingleRoom.cs",
+              "RelativeToolTip": "Lab1\\Domain\\Rooms\\SingleRoom.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T09:53:37.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApartmentRoom.cs",
+              "DocumentMoniker": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Domain\\Rooms\\ApartmentRoom.cs",
+              "RelativeDocumentMoniker": "Lab1\\Domain\\Rooms\\ApartmentRoom.cs",
+              "ToolTip": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Domain\\Rooms\\ApartmentRoom.cs",
+              "RelativeToolTip": "Lab1\\Domain\\Rooms\\ApartmentRoom.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T09:53:54.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SuiteRoom.cs",
+              "DocumentMoniker": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Domain\\Rooms\\SuiteRoom.cs",
+              "RelativeDocumentMoniker": "Lab1\\Domain\\Rooms\\SuiteRoom.cs",
+              "ToolTip": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Domain\\Rooms\\SuiteRoom.cs",
+              "RelativeToolTip": "Lab1\\Domain\\Rooms\\SuiteRoom.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T09:53:44.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreateBookingViewModel.cs",
+              "DocumentMoniker": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Models\\CreateBookingViewModel.cs",
+              "RelativeDocumentMoniker": "Lab1\\Models\\CreateBookingViewModel.cs",
+              "ToolTip": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Models\\CreateBookingViewModel.cs",
+              "RelativeToolTip": "Lab1\\Models\\CreateBookingViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T09:50:33.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Lab1\\Models\\ErrorViewModel.cs",
+              "ToolTip": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Lab1\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T10:29:11.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookingBuilder.cs",
+              "DocumentMoniker": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Domain\\Bookings\\BookingBuilder.cs",
+              "RelativeDocumentMoniker": "Lab1\\Domain\\Bookings\\BookingBuilder.cs",
+              "ToolTip": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Domain\\Bookings\\BookingBuilder.cs",
+              "RelativeToolTip": "Lab1\\Domain\\Bookings\\BookingBuilder.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwCgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T10:00:27.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookingManager.cs",
+              "DocumentMoniker": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Domain\\BookingManager\\BookingManager.cs",
+              "RelativeDocumentMoniker": "Lab1\\Domain\\BookingManager\\BookingManager.cs",
+              "ToolTip": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Domain\\BookingManager\\BookingManager.cs",
+              "RelativeToolTip": "Lab1\\Domain\\BookingManager\\BookingManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T10:01:10.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookingDirector.cs",
+              "DocumentMoniker": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Domain\\Bookings\\BookingDirector.cs",
+              "RelativeDocumentMoniker": "Lab1\\Domain\\Bookings\\BookingDirector.cs",
+              "ToolTip": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Domain\\Bookings\\BookingDirector.cs",
+              "RelativeToolTip": "Lab1\\Domain\\Bookings\\BookingDirector.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T10:00:42.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IBookingBuilder.cs",
+              "DocumentMoniker": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Domain\\Bookings\\IBookingBuilder.cs",
+              "RelativeDocumentMoniker": "Lab1\\Domain\\Bookings\\IBookingBuilder.cs",
+              "ToolTip": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Domain\\Bookings\\IBookingBuilder.cs",
+              "RelativeToolTip": "Lab1\\Domain\\Bookings\\IBookingBuilder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T10:00:15.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Domain\\Bookings\\Booking.cs",
+              "RelativeDocumentMoniker": "Lab1\\Domain\\Bookings\\Booking.cs",
+              "ToolTip": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Domain\\Bookings\\Booking.cs",
+              "RelativeToolTip": "Lab1\\Domain\\Bookings\\Booking.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T10:00:02.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ResortHotelFactory.cs",
+              "DocumentMoniker": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Domain\\HotelFactory\\ResortHotelFactory.cs",
+              "RelativeDocumentMoniker": "Lab1\\Domain\\HotelFactory\\ResortHotelFactory.cs",
+              "ToolTip": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Domain\\HotelFactory\\ResortHotelFactory.cs",
+              "RelativeToolTip": "Lab1\\Domain\\HotelFactory\\ResortHotelFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T09:58:56.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IHotelComplexFactory.cs",
+              "DocumentMoniker": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Domain\\HotelFactory\\IHotelComplexFactory.cs",
+              "RelativeDocumentMoniker": "Lab1\\Domain\\HotelFactory\\IHotelComplexFactory.cs",
+              "ToolTip": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Domain\\HotelFactory\\IHotelComplexFactory.cs",
+              "RelativeToolTip": "Lab1\\Domain\\HotelFactory\\IHotelComplexFactory.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T09:57:47.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BusinessHotelFactory.cs",
+              "DocumentMoniker": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Domain\\HotelFactory\\BusinessHotelFactory.cs",
+              "RelativeDocumentMoniker": "Lab1\\Domain\\HotelFactory\\BusinessHotelFactory.cs",
+              "ToolTip": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Domain\\HotelFactory\\BusinessHotelFactory.cs",
+              "RelativeToolTip": "Lab1\\Domain\\HotelFactory\\BusinessHotelFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T09:58:05.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RoomFactory.cs",
+              "DocumentMoniker": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Domain\\Factory\\RoomFactory.cs",
+              "RelativeDocumentMoniker": "Lab1\\Domain\\Factory\\RoomFactory.cs",
+              "ToolTip": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Domain\\Factory\\RoomFactory.cs",
+              "RelativeToolTip": "Lab1\\Domain\\Factory\\RoomFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T09:57:18.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BookingController.cs",
+              "DocumentMoniker": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Controllers\\BookingController.cs",
+              "RelativeDocumentMoniker": "Lab1\\Controllers\\BookingController.cs",
+              "ToolTip": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Controllers\\BookingController.cs",
+              "RelativeToolTip": "Lab1\\Controllers\\BookingController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAYwD8AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T09:49:45.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Program.cs",
+              "RelativeDocumentMoniker": "Lab1\\Program.cs",
+              "ToolTip": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Program.cs",
+              "RelativeToolTip": "Lab1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T10:33:06.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GroupBookingService.cs",
+              "DocumentMoniker": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Domain\\Prototype\\GroupBookingService.cs",
+              "RelativeDocumentMoniker": "Lab1\\Domain\\Prototype\\GroupBookingService.cs",
+              "ToolTip": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Domain\\Prototype\\GroupBookingService.cs",
+              "RelativeToolTip": "Lab1\\Domain\\Prototype\\GroupBookingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T10:01:42.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Views\\Booking\\Create.cshtml",
+              "RelativeDocumentMoniker": "Lab1\\Views\\Booking\\Create.cshtml",
+              "ToolTip": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Views\\Booking\\Create.cshtml",
+              "RelativeToolTip": "Lab1\\Views\\Booking\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-26T09:51:50.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Lab1\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Lab1\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAPcAAAAAAAAAAAAEwAMBAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-26T10:39:55.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "List.cshtml",
+              "DocumentMoniker": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Views\\Booking\\List.cshtml",
+              "RelativeDocumentMoniker": "Lab1\\Views\\Booking\\List.cshtml",
+              "ToolTip": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Views\\Booking\\List.cshtml",
+              "RelativeToolTip": "Lab1\\Views\\Booking\\List.cshtml",
+              "ViewState": "AgIAACMAAAAAAAAAAAAUwDIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-26T09:52:02.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Lab1\\Views\\_ViewImports.cshtml",
+              "ToolTip": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Lab1\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-26T10:41:28.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Lab1\\Views\\_ViewStart.cshtml",
+              "ToolTip": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Lab1\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-26T10:46:29.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Lab1\\Controllers\\HomeController.cs",
+              "ToolTip": "F:\\6 SEMESTER\\TMPPP\\Lab1\\Lab1\\Lab1\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Lab1\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T10:09:21.634Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

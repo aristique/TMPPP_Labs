@@ -1,0 +1,59 @@
+﻿@using Lab1.Domain.Bookings
+@model IReadOnlyList<Booking>
+
+<div class="summary-card">
+    <div class="summary-title">My bookings</div>
+
+    @if (!Model.Any())
+    {
+        <div class="summary-text">
+            No bookings yet. Start by creating your first stay.
+            <a asp-controller="Booking" asp-action="Create" class="secondary-link">Create booking</a>
+        </div>
+    }
+    else
+    {
+        <table style="width:100%; border-collapse:collapse; margin-top:10px; font-size:13px;">
+            <thead>
+                <tr style="border-bottom:1px solid #e5e7eb; text-align:left;">
+                    <th style="padding:8px 6px;">Guest</th>
+                    <th style="padding:8px 6px;">Room</th>
+                    <th style="padding:8px 6px;">Check in</th>
+                    <th style="padding:8px 6px;">Check out</th>
+                    <th style="padding:8px 6px;">Breakfast</th>
+                    <th style="padding:8px 6px;">Transfer</th>
+                    <th style="padding:8px 6px;">Group</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var b in Model)
+                {
+                    <tr style="border-bottom:1px solid #eef2f7;">
+                        <td style="padding:6px 6px;">@b.GuestName</td>
+                        <td style="padding:6px 6px;">@b.Room.Name</td>
+                        <td style="padding:6px 6px;">@b.CheckIn.ToShortDateString()</td>
+                        <td style="padding:6px 6px;">@b.CheckOut.ToShortDateString()</td>
+                        <td style="padding:6px 6px;">@(b.BreakfastIncluded ? "Yes" : "No")</td>
+                        <td style="padding:6px 6px;">@(b.TransferIncluded ? "Yes" : "No")</td>
+                        <td style="padding:6px 6px;">
+                            <form asp-action="CreateGroup" method="post">
+                                <input type="hidden" name="prototypeId" value="@b.Id" />
+                                <button type="submit"
+                                        class="primary-btn"
+                                        style="padding:5px 10px; font-size:12px; box-shadow:none;">
+                                    Clone group
+                                </button>
+                            </form>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+
+        <div style="margin-top:10px;">
+            <a asp-controller="Booking" asp-action="Create" class="secondary-link">
+                + Create another booking
+            </a>
+        </div>
+    }
+</div>

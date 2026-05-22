@@ -1,0 +1,10 @@
+========== TASK REPORT ==========
+
+  [ ] Изучить паттерн Observer       | High   | 07.05.2026
+  [ ] Реализовать Command + Undo/Redo | High   | 07.05.2026
+  [ ] Написать стратегии сортировки  | Medium | 07.05.2026
+  [ ] Сделать кастомный Iterator     | Medium | 07.05.2026
+  [ ] Реализовать Template Method    | Low    | 07.05.2026
+  [ ] Hello                          | Medium | 07.05.2026
+
+========== END OF REPORT ==========
